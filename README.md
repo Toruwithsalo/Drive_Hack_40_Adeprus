@@ -58,8 +58,8 @@ project-root/
 ### 1. Клонируйте репозиторий
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/Toruwithsalo/Drive_Hack_40_Adeprus
+cd Drive_Hack_40_Adeprus
 ```
 
 ### 2. Создайте виртуальное окружение
